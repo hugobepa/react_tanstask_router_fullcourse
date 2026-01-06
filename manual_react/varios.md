@@ -21,4 +21,4 @@ https://www.youtube.com/watch?v=4rTsQTD9Me4
 https://medium.com/@an.chmelev/meet-tanstack-router-a-modern-fully-type-safe-router-for-react-b0687c152bdb
 https://tanstack.com/router/v1/docs/framework/react/guide/creating-a-router
 
-14:31
+27:27
